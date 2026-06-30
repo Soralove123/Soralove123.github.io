@@ -2,32 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Academic and project portfolio of Zongzheng Yang, focusing on artificial intelligence, robotics, computer vision and software development."
+    >
 
     <title>Zongzheng Yang</title>
 
     <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             margin: 0;
             font-family: Arial, Helvetica, sans-serif;
             background: #ffffff;
-            color: #222;
+            color: #222222;
         }
 
         nav {
             position: sticky;
             top: 0;
-            background: white;
-            border-bottom: 1px solid #ddd;
-            padding: 18px 10%;
             z-index: 10;
+            padding: 18px 10%;
+            background: rgba(255, 255, 255, 0.96);
+            border-bottom: 1px solid #dddddd;
         }
 
         nav a {
+            display: inline-block;
             margin-right: 28px;
-            color: #333;
-            text-decoration: none;
+            color: #333333;
             font-weight: bold;
+            text-decoration: none;
         }
 
         nav a:hover {
@@ -40,6 +54,10 @@
             padding: 70px 30px;
         }
 
+        section {
+            scroll-margin-top: 90px;
+        }
+
         .profile {
             display: flex;
             align-items: center;
@@ -49,59 +67,149 @@
         .profile img {
             width: 230px;
             height: 230px;
+            flex-shrink: 0;
             object-fit: cover;
+            border: 4px solid #f1f3f6;
             border-radius: 50%;
         }
 
         h1 {
-            font-size: 42px;
+            margin-top: 0;
             margin-bottom: 10px;
+            font-size: 42px;
         }
 
         h2 {
             margin-top: 60px;
             padding-bottom: 10px;
-            border-bottom: 2px solid #333;
+            border-bottom: 2px solid #333333;
+        }
+
+        h3 {
+            margin-top: 0;
+            margin-bottom: 14px;
+            font-size: 21px;
         }
 
         p {
-            line-height: 1.7;
             font-size: 17px;
+            line-height: 1.7;
+        }
+
+        a {
+            color: #3467d6;
+        }
+
+        .links {
+            margin-top: 22px;
         }
 
         .links a {
             display: inline-block;
             margin-right: 18px;
+            margin-bottom: 10px;
             color: #3467d6;
+            font-weight: bold;
             text-decoration: none;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        .research-list {
+            color: #444444;
         }
 
         .project {
             margin: 25px 0;
-            padding: 22px;
+            padding: 26px 28px;
             background: #f7f8fa;
-            border-radius: 10px;
+            border: 1px solid transparent;
+            border-radius: 12px;
+            transition:
+                transform 0.2s ease,
+                box-shadow 0.2s ease,
+                border-color 0.2s ease;
+        }
+
+        .project:hover {
+            transform: translateY(-3px);
+            border-color: #e0e5ed;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
+        }
+
+        .project p {
+            margin-bottom: 0;
+        }
+
+        .publication {
+            padding: 24px 28px;
+            background: #f7f8fa;
+            border-radius: 12px;
+        }
+
+        .publication-title {
+            margin-bottom: 8px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .publication-status {
+            color: #666666;
+        }
+
+        .contact-link {
+            text-decoration: none;
+        }
+
+        .contact-link:hover {
+            text-decoration: underline;
         }
 
         footer {
+            padding: 40px 20px;
+            color: #777777;
             text-align: center;
-            color: #777;
-            padding: 40px;
+            border-top: 1px solid #eeeeee;
         }
 
         @media (max-width: 700px) {
-            .profile {
-                flex-direction: column;
+            nav {
+                padding: 14px 20px;
                 text-align: center;
             }
 
-            nav {
-                padding: 15px;
+            nav a {
+                margin: 6px 10px;
+                font-size: 14px;
             }
 
-            nav a {
-                display: inline-block;
-                margin: 6px 10px;
+            .container {
+                padding: 45px 20px;
+            }
+
+            .profile {
+                flex-direction: column;
+                gap: 28px;
+                text-align: center;
+            }
+
+            .profile img {
+                width: 190px;
+                height: 190px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            h2 {
+                margin-top: 45px;
+            }
+
+            .project {
+                padding: 22px;
             }
         }
     </style>
@@ -109,122 +217,206 @@
 
 <body>
 
-<nav>
-    <a href="#about">ABOUT</a>
-    <a href="#research">RESEARCH</a>
-    <a href="#projects">PROJECTS</a>
-    <a href="#publications">PUBLICATIONS</a>
-    <a href="#contact">CONTACT</a>
-</nav>
+    <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#research">RESEARCH</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#publications">PUBLICATIONS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
 
-<main class="container">
+    <main class="container">
 
-    <section id="about" class="profile">
+        <section id="about" class="profile">
 
-        <img src="profile.jpg" alt="Zongzheng Yang">
+            <img
+                src="profile.jpg"
+                alt="Portrait of Zongzheng Yang"
+            >
 
-        <div>
-            <h1>Zongzheng Yang</h1>
+            <div>
+                <h1>Zongzheng Yang</h1>
 
-            <p>
-                Postgraduate student interested in artificial intelligence,
-                computer vision, intelligent robotics and sustainable textile recycling.
-            </p>
+                <p>
+                    I am a postgraduate student interested in artificial
+                    intelligence, computer vision, intelligent robotics,
+                    embedded engineering and sustainable textile recycling.
+                </p>
 
-            <p>
-                My current work focuses on microscopic textile material
-                recognition, damage-aware image optimisation and
-                language-conditioned bimanual robotic manipulation.
-            </p>
+                <p>
+                    My current work focuses on microscopic textile material
+                    recognition, damage-aware image optimisation and
+                    language-conditioned bimanual robotic manipulation.
+                    I also have experience in software development,
+                    intelligent systems and hardware control.
+                </p>
 
-            <div class="links">
-                <a href="mailto:your-email@example.com">Email</a>
+                <div class="links">
+                    <a href="mailto:2742425824@qq.com">
+                        Email
+                    </a>
 
-                <a href="https://github.com/Soralove123"
-                   target="_blank">GitHub</a>
+                    <a
+                        href="https://github.com/Soralove123"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub
+                    </a>
 
-                <a href="#publications">Publications</a>
+                    <a href="#publications">
+                        Publications
+                    </a>
+                </div>
             </div>
-        </div>
 
-    </section>
+        </section>
 
-    <section id="research">
-        <h2>Research Interests</h2>
+        <section id="research">
+            <h2>Research Interests</h2>
 
-        <p>
-            Artificial Intelligence · Computer Vision · Textile Recognition ·
-            Intelligent Sorting · Bimanual Robotics · Vision-Language-Action Models
-        </p>
-    </section>
+            <p class="research-list">
+                Artificial Intelligence · Computer Vision · Textile Recognition ·
+                Intelligent Sorting · Bimanual Robotics ·
+                Vision-Language-Action Models · Embedded Systems ·
+                Software Engineering
+            </p>
+        </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
+        <section id="projects">
+            <h2>Projects</h2>
 
-        <div class="project">
-            <h3>AI-Based Textile Material Recognition</h3>
+            <div class="project">
+                <h3>AI-Based Textile Material Recognition</h3>
+
+                <p>
+                    Development and comparison of machine-learning and
+                    deep-learning models for classifying cotton, polyester
+                    and polycotton from microscopic images.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>
+                    Damage-Aware Neighbourhood-Weighted Optimisation
+                </h3>
+
+                <p>
+                    A neighbourhood-weighted method for improving textile
+                    recognition performance under fibre breakage,
+                    contamination and local texture loss.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Bimanual Robotic Manipulation</h3>
+
+                <p>
+                    A dual-Franka robotic simulation project integrating
+                    scripted control and language-conditioned
+                    Vision-Language-Action training in NVIDIA Isaac Lab.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Teacher–Student Management System</h3>
+
+                <p>
+                    A desktop-based education management system for managing
+                    student information, teacher records, courses, grades,
+                    attendance and user accounts.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Online Dictionary</h3>
+
+                <p>
+                    An online dictionary application supporting word search,
+                    definitions, pronunciation, example sentences and
+                    vocabulary management through a user-friendly interface.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>2D Aircraft Shooting Game</h3>
+
+                <p>
+                    A 2D aircraft shooting game developed with Qt and C++,
+                    featuring multiple game modes, user registration and login,
+                    aircraft upgrades, item systems, sound effects,
+                    score records and rankings.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Smart Home System and Hardware Control</h3>
+
+                <p>
+                    An intelligent home-control system integrating embedded
+                    hardware, sensors and software interfaces for monitoring
+                    and controlling lighting, environmental conditions and
+                    household devices.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Intelligent Logistics and Delivery System</h3>
+
+                <p>
+                    A smart logistics management system designed for order
+                    processing, warehouse management, route planning,
+                    vehicle scheduling and real-time delivery tracking.
+                </p>
+            </div>
+        </section>
+
+        <section id="publications">
+            <h2>Publications</h2>
+
+            <div class="publication">
+                <p class="publication-title">
+                    Damage-Aware Microscopic Textile Material Recognition
+                    Using Neighbourhood-Weighted Optimisation
+                </p>
+
+                <p class="publication-status">
+                    Zongzheng Yang — Manuscript in preparation, 2026.
+                </p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
 
             <p>
-                Development and comparison of machine-learning and
-                deep-learning models for classifying cotton, polyester
-                and polycotton from microscopic images.
+                Email:
+                <a
+                    class="contact-link"
+                    href="mailto:2742425824@qq.com"
+                >
+                    2742425824@qq.com
+                </a>
             </p>
-        </div>
-
-        <div class="project">
-            <h3>Damage-Aware Neighbourhood-Weighted Optimisation</h3>
 
             <p>
-                A neighbourhood-weighted method for improving textile
-                recognition performance under fibre breakage,
-                contamination and local texture loss.
+                GitHub:
+                <a
+                    class="contact-link"
+                    href="https://github.com/Soralove123"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    github.com/Soralove123
+                </a>
             </p>
-        </div>
+        </section>
 
-        <div class="project">
-            <h3>Bimanual Robotic Manipulation</h3>
+    </main>
 
-            <p>
-                A dual-Franka robotic simulation project integrating
-                scripted control and language-conditioned VLA training
-                in NVIDIA Isaac Lab.
-            </p>
-        </div>
-    </section>
-
-    <section id="publications">
-        <h2>Publications</h2>
-
-        <p>
-            <strong>
-                Damage-Aware Microscopic Textile Material Recognition
-                Using Neighbourhood-Weighted Optimisation
-            </strong>
-        </p>
-
-        <p>
-            Zongzheng Yang — Manuscript in preparation, 2026.
-        </p>
-    </section>
-
-    <section id="contact">
-        <h2>Contact</h2>
-
-        <p>Email: your-email@example.com</p>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/Soralove123">
-                github.com/Soralove123
-            </a>
-        </p>
-    </section>
-
-</main>
-
-<footer>
-    © 2026 Zongzheng Yang
-</footer>
+    <footer>
+        © 2026 Zongzheng Yang
+    </footer>
 
 </body>
 </html>
