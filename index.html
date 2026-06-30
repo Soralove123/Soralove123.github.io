@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Zongzheng Yang</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #222;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            background: white;
+            border-bottom: 1px solid #ddd;
+            padding: 18px 10%;
+            z-index: 10;
+        }
+
+        nav a {
+            margin-right: 28px;
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #3467d6;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 70px 30px;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .profile img {
+            width: 230px;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin-top: 60px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #333;
+        }
+
+        p {
+            line-height: 1.7;
+            font-size: 17px;
+        }
+
+        .links a {
+            display: inline-block;
+            margin-right: 18px;
+            color: #3467d6;
+            text-decoration: none;
+        }
+
+        .project {
+            margin: 25px 0;
+            padding: 22px;
+            background: #f7f8fa;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            color: #777;
+            padding: 40px;
+        }
+
+        @media (max-width: 700px) {
+            .profile {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                padding: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">ABOUT</a>
+    <a href="#research">RESEARCH</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#publications">PUBLICATIONS</a>
+    <a href="#contact">CONTACT</a>
+</nav>
+
+<main class="container">
+
+    <section id="about" class="profile">
+
+        <img src="profile.jpg" alt="Zongzheng Yang">
+
+        <div>
+            <h1>Zongzheng Yang</h1>
+
+            <p>
+                Postgraduate student interested in artificial intelligence,
+                computer vision, intelligent robotics and sustainable textile recycling.
+            </p>
+
+            <p>
+                My current work focuses on microscopic textile material
+                recognition, damage-aware image optimisation and
+                language-conditioned bimanual robotic manipulation.
+            </p>
+
+            <div class="links">
+                <a href="mailto:your-email@example.com">Email</a>
+
+                <a href="https://github.com/Soralove123"
+                   target="_blank">GitHub</a>
+
+                <a href="#publications">Publications</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="research">
+        <h2>Research Interests</h2>
+
+        <p>
+            Artificial Intelligence · Computer Vision · Textile Recognition ·
+            Intelligent Sorting · Bimanual Robotics · Vision-Language-Action Models
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>AI-Based Textile Material Recognition</h3>
+
+            <p>
+                Development and comparison of machine-learning and
+                deep-learning models for classifying cotton, polyester
+                and polycotton from microscopic images.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Damage-Aware Neighbourhood-Weighted Optimisation</h3>
+
+            <p>
+                A neighbourhood-weighted method for improving textile
+                recognition performance under fibre breakage,
+                contamination and local texture loss.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Bimanual Robotic Manipulation</h3>
+
+            <p>
+                A dual-Franka robotic simulation project integrating
+                scripted control and language-conditioned VLA training
+                in NVIDIA Isaac Lab.
+            </p>
+        </div>
+    </section>
+
+    <section id="publications">
+        <h2>Publications</h2>
+
+        <p>
+            <strong>
+                Damage-Aware Microscopic Textile Material Recognition
+                Using Neighbourhood-Weighted Optimisation
+            </strong>
+        </p>
+
+        <p>
+            Zongzheng Yang — Manuscript in preparation, 2026.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <p>Email: your-email@example.com</p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/Soralove123">
+                github.com/Soralove123
+            </a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 Zongzheng Yang
+</footer>
+
+</body>
+</html>
